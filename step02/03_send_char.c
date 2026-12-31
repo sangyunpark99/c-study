@@ -18,10 +18,11 @@ int main(void){
     send_char('Y');
     send_char('U');
     send_char('N');
+    send_char('\n');
   }
 }
 
 void send_char(char c){
    UDR0 = c;
-  _delay_ms(200);
+  _delay_ms(2);
 }
