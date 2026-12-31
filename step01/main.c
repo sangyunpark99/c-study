@@ -1,17 +1,19 @@
-#ifndef F_CPU
-#define F_CPU 16000000UL  // 우노의 속도: 16MHz
-#endif
+#include<avr/io.h>
+#include<util/delay.h>
 
-#include <avr/io.h>
-#include <util/delay.h>
+// 0 ~ 7 DDRD, PORTD
+// 8 ~ 13 DDRB, PORTB
+// A0 ~ A5 DDRC, PORTC
 
-int main(void) {
-    // 1. PB0과 PB1을 출력으로 설정하세요. (DDRB)
+int main(void){
+  DDRB |= 0b00000001; // 출력 - 초록
+  DDRB |= 0b00000010; // 출력 - 빨강
 
-    // 2. 초록 LED(PB0)를 켜세요. (PORTB)
-
-    while (1) {
-        // 3. 빨간 LED(PB1)를 뒤집고 0.2초 기다리세요.
-
-    }
+  PORTB |= 0b00000001; // 초록 전기
+  while(1) {
+    PORTB ^= 0b00000010; // 빨강 전기
+    _delay_ms(200);
+    PORTB ^= 0b00000010;
+    _delay_ms(200);
+  }
 }
