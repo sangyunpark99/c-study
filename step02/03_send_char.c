@@ -5,6 +5,8 @@
 // 8 ~ 13 DDRB, PORTB
 // A0 ~ A5 DDRC, PORTC
 
+void send_char(char c);
+
 int main(void){
   UBRR0 = 103;
   UCSR0B |= (1 << TXEN0); // 문자 보내기 켜기
@@ -19,6 +21,7 @@ int main(void){
     send_char('U');
     send_char('N');
     send_char('\n');
+    _delay_ms(1000);
   }
 }
 
