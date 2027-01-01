@@ -15,10 +15,10 @@
 | `return` | 함수의 결과를 돌려주기 | [6단계](../arduino/thermometer/step06) |
 | 배열과 `for` | 상자 여러 개와 정해진 횟수의 반복. 번호는 0부터 | [6단계](../arduino/thermometer/step06) |
 | 쓰레기값 | 값을 넣지 않은 변수에는 무엇이 있을지 모름 | [6단계](../arduino/thermometer/step06) |
+| `volatile` | 다른 곳에서 바뀔 수 있는 값이니 매번 새로 읽기 | [7단계](../arduino/thermometer/step07) |
 
 ## 앞으로 배울 것
 
-- `volatile`과 인터럽트 (7단계)
 - 포인터
 - 구조체
 - 여러 파일로 나누기
