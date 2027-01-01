@@ -31,11 +31,11 @@ int main(void){
     send_char('\n'); // 줄바꿈
 
     if(temp > 30) {
-      PORTB = 0b00000000; // 초록 끄기
-      PORTB |= 0b00000010; // 빨강 켜기
+      PORTB &= ~(1 << PB0); // 초록 끄기
+      PORTB |= (1 << PB1); // 빨강 켜기
     } else {
-      PORTB = 0b00000000; // 빨강 끄기
-      PORTB |= 0b00000001; // 초록 켜기
+      PORTB &= ~(1 << PB1); // 빨강 끄기
+      PORTB |= (1 << PB0); // 초록 켜기
     }
 
     _delay_ms(500);
